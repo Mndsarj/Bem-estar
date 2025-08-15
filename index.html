@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HabitsPro</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #1e293b;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 1rem;
+    }
+    .navbar {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 1px solid #ccc;
+      z-index: 100;
+    }
+    .nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .accent {
+      color: #10b981;
+    }
+    .nav-links a {
+      margin: 0 0.5rem;
+      text-decoration: none;
+      color: #1e293b;
+    }
+    .nav-links a:hover {
+      color: #10b981;
+    }
+    .nav-actions input {
+      padding: 0.3rem;
+      border-radius: 1rem;
+      border: 1px solid #ccc;
+    }
+    .nav-actions button {
+      background: #10b981;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 1rem;
+    }
+    .hero {
+      background: linear-gradient(#0f172a, #1e293b);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    .hero-buttons button, .secondary-btn {
+      padding: 0.7rem 1.2rem;
+      border-radius: 1rem;
+      border: none;
+      background: #10b981;
+      color: white;
+      margin: 0.5rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .secondary-btn {
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+    .hero-info {
+      margin-top: 1rem;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .section {
+      padding: 3rem 1rem;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .section h2 {
+      text-align: center;
+    }
+    .subtitle {
+      text-align: center;
+      color: #64748b;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .alt-bg {
+      background: #f8fafc;
+    }
+    .footer {
+      background: #f1f5f9;
+      padding: 1rem 0;
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Habits<span class="accent">Pro</span></a>
+      <nav class="nav-links">
+        <a href="#recursos">Recursos</a>
+        <a href="#stack">Tecnologias</a>
+        <a href="#depoimentos">Depoimentos</a>
+      </nav>
+      <div class="nav-actions">
+        <input type="email" placeholder="Seu email">
+        <button>Quero testar</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Construa Hábitos Sólidos. <span class="accent">Transforme sua rotina.</span></h1>
+      <p>App de Controle de Hábitos com notificações inteligentes, relatórios e gamificação. Simples, visual e motivador.</p>
+      <div class="hero-buttons">
+        <button>Começar agora</button>
+        <a href="#demo" class="secondary-btn">Ver demo</a>
+      </div>
+      <div class="hero-info">
+        <span>🔒 Dados protegidos</span>
+        <span>👥 Testado com 50 usuários</span>
+        <span>🏆 Foco em usabilidade</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos" class="section">
+    <div class="container">
+      <h2>Funcionalidades principais</h2>
+      <p class="subtitle">Tudo que você precisa para criar e manter hábitos.</p>
+      <div class="grid">
+        <div class="card">✅ <strong>Cadastro de Hábitos</strong><p>Crie hábitos diários, semanais ou mensais com metas e lembretes.</p></div>
+        <div class="card">🔔 <strong>Notificações Inteligentes</strong><p>Lembretes configuráveis por horário e prioridade.</p></div>
+        <div class="card">📊 <strong>Relatórios e Gráficos</strong><p>Acompanhe progresso com linhas, barras e círculos.</p></div>
+        <div class="card">🏅 <strong>Gamificação</strong><p>Pontos, medalhas e desafios para manter a motivação.</p></div>
+        <div class="card">📆 <strong>Histórico</strong><p>Veja o calendário de conclusão de cada hábito.</p></div>
+        <div class="card">⚙️ <strong>Configurações</strong><p>Preferências, tema e integrações em um só lugar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="section alt-bg">
+    <div class="container">
+      <h2>Tecnologias que usamos</h2>
+      <p class="subtitle">Pilha moderna para desempenho e escalabilidade.</p>
+      <div class="grid">
+        <div class="card">📱 <strong>React Native</strong><p>UI fluida para Android e iOS com TS/JS.</p></div>
+        <div class="card">⚡ <strong>Redux Toolkit</strong><p>Estado centralizado para hábitos e progresso.</p></div>
+        <div class="card">📈 <strong>Victory/Recharts</strong><p>Gráficos de evolução e desempenho.</p></div>
+        <div class="card">🔔 <strong>Expo / FCM</strong><p>Push notifications seguras e confiáveis.</p></div>
+        <div class="card">✏️ <strong>Styled Components</strong><p>Design escalável com tema e tokens.</p></div>
+        <div class="card">📈 <strong>API REST + Axios</strong><p>Sincronização rápida com o backend.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos" class="section">
+    <div class="container">
+      <h2>O que os usuários dizem</h2>
+      <p class="subtitle">Feedback real coletado nos testes iniciais.</p>
+      <div class="grid">
+        <div class="card">“Me ajudaria a lembrar de beber água todos os dias.”</div>
+        <div class="card">“Esquecer é meu maior problema — esse app é o que preciso.”</div>
+        <div class="card">“Simples e direto, mais prático que os outros que testei.”</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <span>© 2025 HabitsPro. Todos os direitos reservados.</span>
+      <div>
+        <a href="#" class="secondary-btn">Baixar APK (beta)</a>
+        <a href="#" class="secondary-btn">Repositório</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('scroll', () => {
+      document.querySelectorAll('.section').forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          sec.style.opacity = 1;
+          sec.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
